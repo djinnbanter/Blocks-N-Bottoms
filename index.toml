@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "add_mods.ps1"
+hash = "8c58b42f3fe7f2dbf8a8db8f5361c3eb3d91c2dbf5ea6b2df82b5b6d593fba19"
+
+[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "223115b512f729b12c4605178f9c5d831ef9c697d168410b31a280442f440457"
 metafile = true
@@ -13,6 +17,11 @@ metafile = true
 [[files]]
 file = "mods/almanac.pw.toml"
 hash = "251d6b4f85e9436a0a5a978e35666788065c4352974f01071130107f8812e620"
+metafile = true
+
+[[files]]
+file = "mods/almostunified.pw.toml"
+hash = "46e19e170a2d2f107f22bd939df9f90d25f5a4e1716b4e14f8fe65d518f0d0c8"
 metafile = true
 
 [[files]]
@@ -68,6 +77,11 @@ metafile = true
 [[files]]
 file = "mods/better-advancements.pw.toml"
 hash = "93c4acd165a291c6d1e69c27b05b2747afc926b38a414712263fbc95f42da323"
+metafile = true
+
+[[files]]
+file = "mods/better-library.pw.toml"
+hash = "73f6336113170bc505939f265477717afbeefd46d92b4f70b0bbccb41163ca71"
 metafile = true
 
 [[files]]
@@ -162,6 +176,21 @@ metafile = true
 [[files]]
 file = "mods/create-ballast.pw.toml"
 hash = "a1676d6720ff8a2427aa52eda47d2a51ae5aaaf77ac8b0635978999d0634ec75"
+metafile = true
+
+[[files]]
+file = "mods/create-better-villagers.pw.toml"
+hash = "35d8d571bd9facd23af2cc9793596f966841913c473f31acf964632c5f9fddfe"
+metafile = true
+
+[[files]]
+file = "mods/create-big-cannons-advanced-technologies.pw.toml"
+hash = "2de7339944ca4d988001c6cf30e9bf793cce8e18b6519fa3209afa8fb6ee3f94"
+metafile = true
+
+[[files]]
+file = "mods/create-big-cannons.pw.toml"
+hash = "a0e9ff95570cd9af3374ca8b44aa095447baf94e565f46ae99819d52a9b48dc1"
 metafile = true
 
 [[files]]
@@ -265,6 +294,11 @@ hash = "5de2bbab0826b5241e16746b0b739ca5169b0a9df38181d58e8519e6ea7f535f"
 metafile = true
 
 [[files]]
+file = "mods/create-graphs-power.pw.toml"
+hash = "61b72f5bcf0391532aa9345791362bb6f7ed08aacad602b50b519fc95a5b6f31"
+metafile = true
+
+[[files]]
 file = "mods/create-let-the-adventure-begin.pw.toml"
 hash = "3335da2dab4b7ce03ed925ca3c4237bc2a6b2b410109c14b1b1b5a3fef1221b9"
 metafile = true
@@ -315,8 +349,23 @@ hash = "7b93c5bccdde48fd52022ea2fa1dc9e3d08de2864e0744a4f3bcda17e6c0de8e"
 metafile = true
 
 [[files]]
+file = "mods/create-shuffle-filter.pw.toml"
+hash = "2d2083fc8d2149da8c43947c9577f69dcd0d05abbddf7347e33e7bca3ca94e64"
+metafile = true
+
+[[files]]
 file = "mods/create-sifting.pw.toml"
 hash = "464baff9adb918c7eb8fbfdb2efedeba5f1d3f6eebe87fc3fad5649e8e4ee18e"
+metafile = true
+
+[[files]]
+file = "mods/create-split-the-atom.pw.toml"
+hash = "d0948a734be81a06172dba28e1be9903c3b7ea1c73a59455487da31c584e249b"
+metafile = true
+
+[[files]]
+file = "mods/create-steam-n-rails-1.21.1.pw.toml"
+hash = "80332cead695f1e3c27e99133a48709767d1106f836792bb2fc4d594b88f1a68"
 metafile = true
 
 [[files]]
@@ -366,7 +415,7 @@ metafile = true
 
 [[files]]
 file = "mods/create.pw.toml"
-hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
+hash = "4b0ca63279620ec9ba4c63820a9d4f9ceea9b717227137ea19e5c420c820f858"
 metafile = true
 
 [[files]]
@@ -529,6 +578,11 @@ hash = "f2849c357f9c82d017ff71c6d5e91ac8e51d6b0f2de9e7ae8d95bfb81759cd63"
 metafile = true
 
 [[files]]
+file = "mods/gears-n-kinetics.pw.toml"
+hash = "ca9a6e860a062bf02cdc222775e8adaa2c0d9a38891464eeb55a12eecef69ce4"
+metafile = true
+
+[[files]]
 file = "mods/geckolib.pw.toml"
 hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
 metafile = true
@@ -581,6 +635,16 @@ metafile = true
 [[files]]
 file = "mods/jade.pw.toml"
 hash = "0a63a47d6ca498aa5b8af8304d397f0a2a9d3d911d48e71a1b949ed9df5e14ab"
+metafile = true
+
+[[files]]
+file = "mods/jakes-build-tools-emijeicreative-compatibility.pw.toml"
+hash = "52dfda8272c421c1b319df322f6cf100fc2190d80401430f1f10a3fc25bcabcf"
+metafile = true
+
+[[files]]
+file = "mods/jakes-build-tools.pw.toml"
+hash = "3165dc4ae8367f087c4140074995bbc60f65e856fc01d305d2a543fb140e1efd"
 metafile = true
 
 [[files]]
@@ -809,6 +873,16 @@ hash = "bd3ede0049d2d81ea7e6d44504d88328354bf2a60f60dc4a319351c8acf76669"
 metafile = true
 
 [[files]]
+file = "mods/rpl.pw.toml"
+hash = "7815e5a589de0c02a62ae83590e1f75f4d0c269e48f2435ce2ac448976ddf49f"
+metafile = true
+
+[[files]]
+file = "mods/ruminate.pw.toml"
+hash = "3fd7f15935fca7757a1e3e9a54eb3a199800e9868b20fbb2918e1a454c05bf8c"
+metafile = true
+
+[[files]]
 file = "mods/sable.pw.toml"
 hash = "00838cfa74376ea3a0cf52292d541f6a03f782ed0c2391211b3275a19984566d"
 metafile = true
@@ -861,6 +935,11 @@ metafile = true
 [[files]]
 file = "mods/sparsestructures.pw.toml"
 hash = "993b4e4970e1a5ef2fe7c6712212f57a84dcf8b31d4b6863540b6395c4f9ce09"
+metafile = true
+
+[[files]]
+file = "mods/ssrd.pw.toml"
+hash = "e9729222b509d513cd3270b8c59a5f257432647f06651b4d94825e1738a845a3"
 metafile = true
 
 [[files]]

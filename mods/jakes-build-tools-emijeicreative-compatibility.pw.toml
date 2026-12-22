@@ -1,0 +1,13 @@
+name = "Jake's Build Tools: EMI/JEI/Creative Compatibility"
+filename = "jbtviewer-neoforge-1.21.1-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/jQgw9iQp/versions/Up81KkkJ/jbtviewer-neoforge-1.21.1-1.0.0.jar"
+hash-format = "sha512"
+hash = "0976f6c08221af52cea74b8d284b7fa3fba0ba523dc610c472fbf537be17b7635c217ebb290360bdf0830d7476bf2bd36f85900822dbf7042a3a06d5c3809bcb"
+
+[update]
+[update.modrinth]
+mod-id = "jQgw9iQp"
+version = "Up81KkkJ"

@@ -1,0 +1,13 @@
+name = "Create: Better Villagers"
+filename = "create_better_villagers-neoforge-1.21.1-2.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kS90mr4y/versions/Z9J4wDiu/create_better_villagers-neoforge-1.21.1-2.1.1.jar"
+hash-format = "sha512"
+hash = "d4f99f7aac45db6b497fada75db1eb93dd505b64679cca3cb79c245f23c837bae0efc579c989a621262c320e5a7c7dada154103db7f0600563ff32818c3c5584"
+
+[update]
+[update.modrinth]
+mod-id = "kS90mr4y"
+version = "Z9J4wDiu"
