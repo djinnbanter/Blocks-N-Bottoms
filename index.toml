@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "add_mods.ps1"
-hash = "8c58b42f3fe7f2dbf8a8db8f5361c3eb3d91c2dbf5ea6b2df82b5b6d593fba19"
-
-[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "223115b512f729b12c4605178f9c5d831ef9c697d168410b31a280442f440457"
 metafile = true

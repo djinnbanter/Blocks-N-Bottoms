@@ -4,3 +4,5 @@
 packwiz.exe
 *.mrpack
 *.py
+
+*.ps1
