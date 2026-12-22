@@ -614,6 +614,11 @@ hash = "dd065ae60316b8d48d31d1a086b3bfd5ca4b858f33a70385782e87f4cd11cdeb"
 metafile = true
 
 [[files]]
+file = "mods/incendium.pw.toml"
+hash = "5a1604eb3c113c5a540de4768de72660ea652b41730ea318798a24b9f60d88b7"
+metafile = true
+
+[[files]]
 file = "mods/interiors.pw.toml"
 hash = "e7e6b3effe3022cf1fdb900c857111fdcbfd6b385c2d5bd28c914efaed436ecb"
 metafile = true
