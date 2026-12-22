@@ -1,0 +1,13 @@
+name = "Create: Extended train deco"
+filename = "extraindeco-0.2.2b-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jBCnqXvr/versions/YanzlmEy/extraindeco-0.2.2b-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "67e893a106daa7916d262f383030962847b6dbbbf717a0a2d25e2d07094b99599a10f33c5649300ec3757509d56dad5551545018392853b228b6bcc94f5f5ad8"
+
+[update]
+[update.modrinth]
+mod-id = "jBCnqXvr"
+version = "YanzlmEy"

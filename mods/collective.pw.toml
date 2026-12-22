@@ -1,0 +1,13 @@
+name = "Collective"
+filename = "collective-1.21.1-9.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/U8IXsFNj/collective-1.21.1-9.7.jar"
+hash-format = "sha512"
+hash = "8c28f97d23e9cf46ca72ae8789ead0ca14ddbd39ac1dcbbfa509d42806e794203401cdb01eef0e78952089a6621b18a4f9dfa2f8e4f917f7147a73cba3ea13a2"
+
+[update]
+[update.modrinth]
+mod-id = "e0M1UDsY"
+version = "U8IXsFNj"

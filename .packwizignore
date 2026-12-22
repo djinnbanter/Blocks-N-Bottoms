@@ -1,0 +1,6 @@
+.git/
+.gitattributes
+.packwizignore
+packwiz.exe
+*.mrpack
+*.py
