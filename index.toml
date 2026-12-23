@@ -360,11 +360,6 @@ hash = "7b93c5bccdde48fd52022ea2fa1dc9e3d08de2864e0744a4f3bcda17e6c0de8e"
 metafile = true
 
 [[files]]
-file = "mods/create-ship-glue.pw.toml"
-hash = "ed707af99d4815df117de9c1b4e98e9a5921735690a309727963a151b8bf12ce"
-metafile = true
-
-[[files]]
 file = "mods/create-shuffle-filter.pw.toml"
 hash = "2d2083fc8d2149da8c43947c9577f69dcd0d05abbddf7347e33e7bca3ca94e64"
 metafile = true
