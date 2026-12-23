@@ -231,7 +231,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-deco.pw.toml"
-hash = "67a405e6307f900d168deaa954a4309c3b44a6025e4efd7b8e774b6f9d3a69cd"
+hash = "3f767e8bd0f5b73838dfdb902737992e3ea0130e2c49fe4849438a3817980b31"
 metafile = true
 
 [[files]]
@@ -280,6 +280,11 @@ hash = "24321b315a7cd5f164f65cf9b419629d1215cd7a081a98cde81e970a565785d5"
 metafile = true
 
 [[files]]
+file = "mods/create-fishery-industry.pw.toml"
+hash = "7fa59c071e073a24c3cde69d1822e4428a47571d084efd57ef7aa7f677195ce5"
+metafile = true
+
+[[files]]
 file = "mods/create-food.pw.toml"
 hash = "051f4938668f45e9fa4ff9b8fffc4120a5fa17cdc5b41ee6caac04442796c13a"
 metafile = true
@@ -307,6 +312,11 @@ metafile = true
 [[files]]
 file = "mods/create-liquid-fuel.pw.toml"
 hash = "69fc8e5bb97d5ed685c2344572caa78498beb58cda9ab4735076426f0b555ea5"
+metafile = true
+
+[[files]]
+file = "mods/create-massive-turbines.pw.toml"
+hash = "1ab6b03c83dc715caa4dc683957a7d02566b211ac010a8b1051c58a2a0898db2"
 metafile = true
 
 [[files]]
@@ -347,6 +357,11 @@ metafile = true
 [[files]]
 file = "mods/create-railways-navigator.pw.toml"
 hash = "7b93c5bccdde48fd52022ea2fa1dc9e3d08de2864e0744a4f3bcda17e6c0de8e"
+metafile = true
+
+[[files]]
+file = "mods/create-ship-glue.pw.toml"
+hash = "ed707af99d4815df117de9c1b4e98e9a5921735690a309727963a151b8bf12ce"
 metafile = true
 
 [[files]]
@@ -405,6 +420,11 @@ hash = "2e0e167422dc70f6d92da6669020e1cfd4417e47118ea66bd8f566a3295c8040"
 metafile = true
 
 [[files]]
+file = "mods/create-tweaker-renew.pw.toml"
+hash = "cf0d544b4d8a7732ded404236aed2d7c8f6114f2d50117f8e95c9173d1d64937"
+metafile = true
+
+[[files]]
 file = "mods/create-ultimate-factory.pw.toml"
 hash = "34d808989e71221b8e01a44bc8031f20af1c94981acb0cba4669e0e58be69629"
 metafile = true
@@ -416,7 +436,7 @@ metafile = true
 
 [[files]]
 file = "mods/create.pw.toml"
-hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
+hash = "4b0ca63279620ec9ba4c63820a9d4f9ceea9b717227137ea19e5c420c820f858"
 metafile = true
 
 [[files]]
@@ -451,6 +471,11 @@ metafile = true
 [[files]]
 file = "mods/curios.pw.toml"
 hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
+metafile = true
+
+[[files]]
+file = "mods/delightful-creators-forge.pw.toml"
+hash = "77bec5cdf60a8aa58c49178244e188c60b6bc48c137e44948bb069251beb13c6"
 metafile = true
 
 [[files]]
@@ -609,11 +634,6 @@ hash = "60bc5f39269cc9b2f93611526c62a0ce8600dd211c5b683f485e6e921e352686"
 metafile = true
 
 [[files]]
-file = "mods/improved-village-placement.pw.toml"
-hash = "dd065ae60316b8d48d31d1a086b3bfd5ca4b858f33a70385782e87f4cd11cdeb"
-metafile = true
-
-[[files]]
 file = "mods/incendium.pw.toml"
 hash = "5a1604eb3c113c5a540de4768de72660ea652b41730ea318798a24b9f60d88b7"
 metafile = true
@@ -685,7 +705,7 @@ metafile = true
 
 [[files]]
 file = "mods/kotlin-lang-forge.pw.toml"
-hash = "64c2c985ec0b77dc188badffedb708edce2c3654cdcfa59618179587e7a39fcf"
+hash = "215f6c1423ea942deeddcdb04a94468c588c59ab8f391c9d39ac84a8dc0f03c3"
 metafile = true
 
 [[files]]
@@ -755,7 +775,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
+hash = "0fb88137b7610b0400798961bbd9af93a9ec839ad87a90e2cdb17e022ca3e27a"
 metafile = true
 
 [[files]]

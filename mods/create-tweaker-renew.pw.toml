@@ -1,0 +1,13 @@
+name = "Create: Tweaker Renew - In-Game Recipe Editor (No Scripts)"
+filename = "ezcreatetweaker-1.21.1-0.3.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0af13b2e38b9c292509e1185f42e383859ea1a97"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10406743
+project-id = 1829064
