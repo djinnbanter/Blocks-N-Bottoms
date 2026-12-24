@@ -146,7 +146,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "dfb3fb1e4a5b79ded40b952bededce251aa80a55c13ff0f337f2d56f4b01b07d"
+hash = "6f3eff30e702ee9e35830f6cd050627d3e8128e8cca5ace0936f2d13fcdb6998"
 metafile = true
 
 [[files]]
@@ -266,7 +266,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-enchantment-industry.pw.toml"
-hash = "5f76bdf0fe120e62cc3ae298e911727fa45c70dd191fd9c2b213029c7601576c"
+hash = "5c62cf6185d743842bb264bc2b30730bd3090134038a2bcc32b82218e79229f1"
 metafile = true
 
 [[files]]
@@ -485,7 +485,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "2a53305675ed19d31c4cfb445cf93c07488ff50ae35fd572490ed174e2844138"
+hash = "3491403454c1f58ccb5473420e2dbfa1064d6ff993ca8d36e69364feb4e5b7a6"
 metafile = true
 
 [[files]]
@@ -495,7 +495,7 @@ metafile = true
 
 [[files]]
 file = "mods/dragonlib.pw.toml"
-hash = "f94d6adc0d3568882c0784ec8de51a7cdad3bd5949c0e200a0807baddd943293"
+hash = "724608c8b04584f2644867fffaff0d9620f469268b2ab3a796ec9e4f3b243dfa"
 metafile = true
 
 [[files]]
@@ -590,7 +590,7 @@ metafile = true
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
-hash = "250c92ca033d65acefaca57969cd6f7bf5afa2b6412792d7be0e49a244834f73"
+hash = "f25471ce00d7f5b4f81c43abc3d196d32fd764b3e121ce5d80b7f8df0bc5395c"
 metafile = true
 
 [[files]]
@@ -675,7 +675,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei-stuff.pw.toml"
-hash = "b2b6848e26b4e4a73f8708bebc7d7c4a999bfa3a99b58b71238f0e73df0358c1"
+hash = "f2b24e6bd124dfe52a594af4490e02c9d7a63a49a2fcd897e1e912261e62eea8"
 metafile = true
 
 [[files]]
@@ -700,7 +700,7 @@ metafile = true
 
 [[files]]
 file = "mods/kotlin-lang-forge.pw.toml"
-hash = "215f6c1423ea942deeddcdb04a94468c588c59ab8f391c9d39ac84a8dc0f03c3"
+hash = "ede4ddf920f11c015ec20cabcba01c93c536bc0f032dd5c810774af2f4829dbe"
 metafile = true
 
 [[files]]
@@ -770,12 +770,12 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "0fb88137b7610b0400798961bbd9af93a9ec839ad87a90e2cdb17e022ca3e27a"
+hash = "1937c9ddf1829aef17687cbb1fa3b2dde504de1c853f9600e1cd6424c750488e"
 metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "bfd585d193a73549fd3276833f477a2405a2da45c8764f9ca38c6d3bc65a6b79"
+hash = "a6d31caa637ebc8c85f504093b244a7ce715b89ffb99b2a067d9e891498df93d"
 metafile = true
 
 [[files]]
@@ -974,7 +974,7 @@ hash = "bb6fce647ef66f1915f7cd5adf4aac5862ecf45462005ccaf20314c4db830d4d"
 
 [[files]]
 file = "mods/streams-reflowing.pw.toml"
-hash = "2d411b12c4877129c1b17963fb7b106c0311d87719b4dff8e5639e947f0454f5"
+hash = "0f26e48abf2a75baed7c96ab5fd7a9fa2da3b8606dffd7cd00330aa58a6e2eb6"
 metafile = true
 
 [[files]]

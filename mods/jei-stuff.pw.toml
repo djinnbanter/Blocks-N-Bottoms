@@ -1,13 +1,13 @@
 name = "JEI Stuff"
-filename = "jeistuff-1.21.1-1.4.0.jar"
+filename = "jeistuff-1.21.1-1.4.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b82df5cb3d805af4a4f27d38e30750f0ae48d09d"
+hash = "cc7a3fb621ca3d5992f8134dbcc72ac127b4ea1f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9533556
+file-id = 10552672
 project-id = 978621
