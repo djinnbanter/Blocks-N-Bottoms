@@ -868,6 +868,11 @@ hash = "d465abcc806c0d4fdeefb6a5e774cca4fff0ffd27d7c75954ab4688f4c9eaf05"
 metafile = true
 
 [[files]]
+file = "mods/railways-untold.pw.toml"
+hash = "7637c32bb60715fa842c97cd0ab6b6ebdc92a572e0585c4ef444a97376fa2e6b"
+metafile = true
+
+[[files]]
 file = "mods/rechiseled-create.pw.toml"
 hash = "f7758221468760a7d22b31f97e822f5a66fa1fa21d2c8b4b3bb21ca01faff3cd"
 metafile = true
