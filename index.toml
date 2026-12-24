@@ -6,6 +6,10 @@ hash = "223115b512f729b12c4605178f9c5d831ef9c697d168410b31a280442f440457"
 metafile = true
 
 [[files]]
+file = "mods/Design-n-Decor-1.21.1-2.2b-restored.jar"
+hash = "0aa7332057a094594aa17f49c9947bc4c08c889ee17bfff47bcc1cbff3b14dd3"
+
+[[files]]
 file = "mods/ai-improvements.pw.toml"
 hash = "035d27b4ea4da57db6cb1b2999c5ee2017737310811f86fb29f80526718b05fc"
 metafile = true
@@ -232,11 +236,6 @@ metafile = true
 [[files]]
 file = "mods/create-deco.pw.toml"
 hash = "3f767e8bd0f5b73838dfdb902737992e3ea0130e2c49fe4849438a3817980b31"
-metafile = true
-
-[[files]]
-file = "mods/create-design-n-decor.pw.toml"
-hash = "e05bc0c3ee97da0dfcf9dabd3c3eaee0e90819091ead3f500ddc3b1caf77fe54"
 metafile = true
 
 [[files]]
@@ -795,7 +794,7 @@ metafile = true
 
 [[files]]
 file = "mods/mru.pw.toml"
-hash = "f12ee0c88176e66a61de272f1be98077a86560c199903514de7657564130c34f"
+hash = "5b59dd511756564cee232aeed37684650f7a86bbf84e6c3ac0002e57e1f8212d"
 metafile = true
 
 [[files]]
@@ -950,7 +949,7 @@ metafile = true
 
 [[files]]
 file = "mods/sound.pw.toml"
-hash = "4063a3c0f2f9a6544a870f0b90679441d7333652875dafbe3db255fc67f72c82"
+hash = "9de9e0826db9032500ee98dfc972b5b256ba86ca21776c1469a4b0d4eb10b390"
 metafile = true
 
 [[files]]
