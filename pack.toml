@@ -1,12 +1,12 @@
 name = "Blocks N Bottoms"
 author = "ZIGGY"
-version = "1.0.3"
+version = "1.0.4"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "9305791f6a15ff5973b957ec30e51467069af9e678905d124bc86a33418b3319"
+hash = "b195d8a5ec06819d700261aa1d8d568ea69403c5e9f3d0477a78b08ee2da2f05"
 
 [versions]
 minecraft = "1.21.1"
