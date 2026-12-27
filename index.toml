@@ -515,7 +515,7 @@ metafile = true
 
 [[files]]
 file = "mods/dragonlib.pw.toml"
-hash = "0cb381bbf96625c9a5abe40304f8daa150939b40c711c01875b0ee18783290e2"
+hash = "6660fc5165382edc9f9f6b11a2d0a8f8adf41feaf6ab5c1fa0c2534dfb6d827f"
 metafile = true
 
 [[files]]
