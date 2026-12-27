@@ -6,3 +6,5 @@ packwiz.exe
 *.py
 *.ps1
 *.bat
+pack_gui/
+Manage-Pack-GUI.bat

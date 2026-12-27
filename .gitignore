@@ -2,3 +2,5 @@ manage_pack.ps1
 Manage-Pack.bat
 packwiz.exe
 *.mrpack
+pack_gui/
+Manage-Pack-GUI.bat

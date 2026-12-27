@@ -21,7 +21,7 @@ metafile = true
 
 [[files]]
 file = "mods/almostunified.pw.toml"
-hash = "46e19e170a2d2f107f22bd939df9f90d25f5a4e1716b4e14f8fe65d518f0d0c8"
+hash = "3fd61ad58b5caa764fdfa5e6cbfbbd03d121b508dbc6158d36115cd77777e673"
 metafile = true
 
 [[files]]
@@ -81,7 +81,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-library.pw.toml"
-hash = "73f6336113170bc505939f265477717afbeefd46d92b4f70b0bbccb41163ca71"
+hash = "171a056136678847dff39e5f49ffb7e7ea4d61b40d3afe4db783d0200a122f6b"
 metafile = true
 
 [[files]]
@@ -120,7 +120,7 @@ hash = "0b305d4d92600066938aff09d5112f932971178e678a8a232d89f855b0d283d7"
 
 [[files]]
 file = "mods/chat-heads.pw.toml"
-hash = "80455b28c3010ad153ccabc2998cb445b9854b26b386628243a9c8160b8d7e8e"
+hash = "02ce77be896d0f8de0a4df1afc2d077bdf759c1410f699db3b6566ff48878fda"
 metafile = true
 
 [[files]]
@@ -151,6 +151,11 @@ metafile = true
 [[files]]
 file = "mods/collective.pw.toml"
 hash = "6f3eff30e702ee9e35830f6cd050627d3e8128e8cca5ace0936f2d13fcdb6998"
+metafile = true
+
+[[files]]
+file = "mods/colorwheel.pw.toml"
+hash = "8c41ec59a14ea99db89ea187dd3b93d71007a092c446080b1b2c35bf01a1dc0a"
 metafile = true
 
 [[files]]
@@ -415,7 +420,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-tweaker-renew.pw.toml"
-hash = "cf0d544b4d8a7732ded404236aed2d7c8f6114f2d50117f8e95c9173d1d64937"
+hash = "9cc626f871dc3f5e1f93381166f09b5f84a39a2048d3fe4f0e4842f0a8708cb5"
 metafile = true
 
 [[files]]
@@ -494,7 +499,7 @@ metafile = true
 
 [[files]]
 file = "mods/dragonlib.pw.toml"
-hash = "724608c8b04584f2644867fffaff0d9620f469268b2ab3a796ec9e4f3b243dfa"
+hash = "0cb381bbf96625c9a5abe40304f8daa150939b40c711c01875b0ee18783290e2"
 metafile = true
 
 [[files]]
@@ -589,7 +594,7 @@ metafile = true
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
-hash = "6a0dc1cbeaaac24359da532a1cea21407038219207d05cee0b0146bd595444e5"
+hash = "b10ee8581376f3ca0cd8f9f9504af763b2a1bd63e863446c757c04a584f079fd"
 metafile = true
 
 [[files]]
@@ -624,7 +629,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-aircraft.pw.toml"
-hash = "60bc5f39269cc9b2f93611526c62a0ce8600dd211c5b683f485e6e921e352686"
+hash = "b6d982f9208fd33ddfb0b3b0e03515d067b8dc2dbd2488676d8806fb51b4be7e"
 metafile = true
 
 [[files]]
@@ -638,13 +643,13 @@ hash = "e7e6b3effe3022cf1fdb900c857111fdcbfd6b385c2d5bd28c914efaed436ecb"
 metafile = true
 
 [[files]]
-file = "mods/iris-flw-compat.pw.toml"
-hash = "ed85b2ed42beb6523223eef6f0ae397ed29f8059b2bf5aa08d8598de04865614"
+file = "mods/iris.pw.toml"
+hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
 metafile = true
 
 [[files]]
-file = "mods/iris.pw.toml"
-hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
+file = "mods/ixeris.pw.toml"
+hash = "836f33e7196a126528fbf573b1154f2fda37873fe0469f37fa882059502dd232"
 metafile = true
 
 [[files]]
@@ -694,7 +699,7 @@ metafile = true
 
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
-hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
+hash = "72e9372cfead0a5d2578da09c2a5d0611a1533251a460545c57bdc89cb5f45bc"
 metafile = true
 
 [[files]]
@@ -769,7 +774,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "1937c9ddf1829aef17687cbb1fa3b2dde504de1c853f9600e1cd6424c750488e"
+hash = "6f58d8d46e899edf8825be7debebe72ce0f78eac9c415d886509f6de019078d7"
 metafile = true
 
 [[files]]
@@ -969,7 +974,7 @@ metafile = true
 
 [[files]]
 file = "mods/ssrd.pw.toml"
-hash = "e9729222b509d513cd3270b8c59a5f257432647f06651b4d94825e1738a845a3"
+hash = "95d17691e0f204a163e0735ee82542359037a14a2d540a722007c9afc70cfc57"
 metafile = true
 
 [[files]]
