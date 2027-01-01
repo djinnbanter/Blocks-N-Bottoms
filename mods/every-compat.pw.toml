@@ -1,13 +1,13 @@
 name = "Every Compat (Wood Good)"
-filename = "everycomp-1.21-2.11.65-neoforge.jar"
+filename = "everycomp-1.21-2.11.66-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/eiktJyw1/versions/nXLlio7p/everycomp-1.21-2.11.65-neoforge.jar"
+url = "https://cdn.modrinth.com/data/eiktJyw1/versions/9lmsCFJb/everycomp-1.21-2.11.66-neoforge.jar"
 hash-format = "sha512"
-hash = "74fe6c6ff344a26b92696963ec76dbe57efd5b01d20c636e20116bf8a1842357f22c80e4bfdb56bda678c617ee2452446502fa76b1ad643f69edce0c7bc28ff0"
+hash = "e71989ebd32a8208b0a923a17526cd4617267d7a65da136b7a22bda9c74d3a38219eeb2437454559f1ad0319dea7323d9496b6212b65484faf5ee9fea746adeb"
 
 [update]
 [update.modrinth]
 mod-id = "eiktJyw1"
-version = "nXLlio7p"
+version = "9lmsCFJb"

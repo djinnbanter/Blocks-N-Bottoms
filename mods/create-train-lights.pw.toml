@@ -1,13 +1,13 @@
 name = "Create Train Lights"
-filename = "ctl-neoforge-1.2.0.jar"
+filename = "ctl-neoforge-1.2.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/nRC3whhL/versions/nZ2FO2DF/ctl-neoforge-1.2.0.jar"
+url = "https://cdn.modrinth.com/data/nRC3whhL/versions/yoVDX6DF/ctl-neoforge-1.2.1.jar"
 hash-format = "sha512"
-hash = "b064dc85bca4a553d17822577da5fd6b0e2a321c734b91286a141d4e89ed32613fa13ea96fa6b3ab796dbac20a91c607f85595ab4afa6eb90619d18ffa7ebed4"
+hash = "4b51a90eb32e4312c9b9709d47f311a229c58c61d278f9cf52f005645461d1b4fd2724ef1f33db68448868f59f718edd764c17d21416a9be54fe4d1fa3299b3e"
 
 [update]
 [update.modrinth]
 mod-id = "nRC3whhL"
-version = "nZ2FO2DF"
+version = "yoVDX6DF"
